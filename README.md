@@ -25,8 +25,8 @@ The Data Analyst portfolio demonstrates cleaning, KPI reporting, cohort analysis
 
 ### Data Science Projects
 
-- [Project 1 — Customer Churn Prediction App](01-customer-churn-prediction-app/README.md) · [Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
-- [Project 2 — Demand Forecasting & Inventory](02-demand-forecasting-inventory/README.md) · [Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
+- [Project 1 — Customer Churn Prediction App](01-customer-churn-prediction-app/README.md) · [01-customer-churn-prediction-app/data/generate_data.py](https://tonny-portfolio-asyypgfsxv5fpoblkqs6zg.streamlit.app/) · [01-customer-churn-prediction-app/app.py](https://tonny-portfolio-x5neyqkbsszwdgenjka4zh.streamlit.app/)
+- [Project 2 — Demand Forecasting & Inventory](02-demand-forecasting-inventory/README.md) · [02-demand-forecasting-inventory/app.py](https://tonny-portfolio-clrmrqfafev7p7sthq9bix.streamlit.app/)
 - [Project 3 — Document Q&A / RAG Pipeline](03-document-qa-rag-pipeline/README.md) · [Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
 - [Project 4 — Causal Inference / Uplift Marketing](04-causal-uplift-marketing/README.md) · [Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
 

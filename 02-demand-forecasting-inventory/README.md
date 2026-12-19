@@ -4,7 +4,7 @@ How much should each store reorder to cover the next supplier lead time without 
 
 ## 2. Live App Link
 
-[Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
+[Live app — `02-demand-forecasting-inventory/app.py`](https://tonny-portfolio-clrmrqfafev7p7sthq9bix.streamlit.app/)
 
 Choose a store and product to inspect its forecast, on-hand stock, and suggested reorder quantity.
 

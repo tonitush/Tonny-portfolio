@@ -2,9 +2,10 @@
 
 Which customers should a subscription team contact before they cancel? In a synthetic holdout of 1,500 customers, the model ranked 43.2% of churners in the highest-risk 20% of accounts, or 2.16 times the capture expected from random selection. This is a prioritization result, not proof that outreach prevents churn.
 
-## 2. Live App Link
+## 2. Live App Links
 
-[Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
+- [Live app — `01-customer-churn-prediction-app/data/generate_data.py`](https://tonny-portfolio-asyypgfsxv5fpoblkqs6zg.streamlit.app/)
+- [Live app — `01-customer-churn-prediction-app/app.py`](https://tonny-portfolio-x5neyqkbsszwdgenjka4zh.streamlit.app/)
 
 The app lets a recruiter adjust a customer profile and see its estimated churn probability and the model features pushing the score up or down.
 
