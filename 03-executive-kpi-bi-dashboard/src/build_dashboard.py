@@ -107,7 +107,9 @@ def main() -> None:
     )
     chart.update_layout(margin=dict(t=55, l=10, r=10, b=10), coloraxis_colorbar_title="Gross profit (UGX)")
     kpi_cards = "".join(
-        f'<article><span>{row.kpi}</span><strong>{row.value:,.0f}</strong><small>{row.definition}</small></article>'
+        f'<article><span>{row.kpi}</span><strong>{row.value:.1%}</strong><small>{row.definition}</small></article>'
+        if row.kpi == "Gross margin"
+        else f'<article><span>{row.kpi}</span><strong>{row.value:,.0f}</strong><small>{row.definition}</small></article>'
         for row in kpis.itertuples()
     )
     html = f"""<!doctype html>
