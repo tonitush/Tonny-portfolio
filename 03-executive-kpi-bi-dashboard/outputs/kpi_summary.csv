@@ -1,0 +1,6 @@
+kpi,value,definition
+Net sales,1121073100.0,"Sum of line sales after discounts, UGX"
+Orders,6000.0,Distinct order IDs in the period
+Active customers,1560.0,Distinct customers with at least one order in the period
+Average order value,186845.51666666666,"Net sales divided by distinct orders, UGX"
+Gross margin,0.30178052341100686,Gross profit divided by net sales

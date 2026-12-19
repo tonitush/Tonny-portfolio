@@ -1,0 +1,11 @@
+metric,value
+control_conversion_rate,0.10637254901960784
+treatment_conversion_rate,0.1326530612244898
+absolute_lift_percentage_points,2.6280512204881963
+relative_lift_percent,24.70610363961254
+difference_ci_95_low_percentage_points,0.6167919344722297
+difference_ci_95_high_percentage_points,4.639310506504163
+two_sided_proportion_z_test_p_value,0.010352035526302249
+z_statistic,2.563843012742161
+chi_square_statistic,6.573290993986799
+chi_square_p_value,0.010352035526302242

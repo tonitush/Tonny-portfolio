@@ -1,80 +1,54 @@
-# Tonny Tushabe Kabenge
+# 1. Business Question First: How can an analyst turn unreliable business data into decisions that improve business performance?
 
-### Data Scientist / Data Analyst
+## 2. Short Summary
 
-📍 Kampala, Uganda &nbsp;|&nbsp; 📧 tonitushabenyaru09@gmail.com &nbsp;|&nbsp; 📱 +256 769 542 449
-🌍 Open to Remote, Hybrid, On-site & Relocation
+This portfolio presents five end-to-end analytics projects, from messy operational data to executive dashboards and a tested retention recommendation. The examples use reproducible synthetic business data, with one live Kampala weather feed to show an automated refresh in practice.
 
-[LinkedIn](https://www.linkedin.com/in/tushabetonny-7b8a961bb) • [GitHub](#) • [Portfolio](#)
+## 3. Live Links
 
----
+- [Project 1 — Messy Data Cleaning](01-messy-data-cleaning-case-study/README.md)
+- [Project 2 — Live Data Dashboard](02-live-data-dashboard/README.md)
+- [Project 3 — Executive KPI Dashboard](03-executive-kpi-bi-dashboard/README.md)
+- [Project 4 — Cohort Retention & A/B Test](04-cohort-retention-ab-test/README.md)
+- [Project 5 — End-to-End Churn Case Study](05-end-to-end-business-case-study/README.md)
+- [Interactive retail KPI dashboard](03-executive-kpi-bi-dashboard/outputs/dashboard.html)
+- [Scheduled weather-data refresh workflow](https://github.com/tonitush/Tonny-portfolio/actions/workflows/update_data.yml)
+- [GitHub Pages portfolio site](LINK_HERE) — replace this placeholder after publishing a hosted dashboard.
 
-## About Me
+## 4. Data Source Context
 
-I'm a Data Scientist and Data Analyst with 5+ years of experience turning raw data into actionable insights using SQL, Python (Pandas, NumPy, Scikit-learn), Tableau, and Power BI. I specialize in statistical analysis, predictive modeling, machine learning, and data visualization — with a track record of optimizing workflows and improving business decision-making.
+Projects 1, 3, 4, and 5 use generated, seeded sample data rather than real customer records. They cover a 500-row order export with 20 appended duplicate rows (Project 1), 6,000 retail order lines from January 2025 through June 2026 (Project 3), 4,000 experiment users signed up January–June 2025 (Project 4), and a 2,500-customer churn snapshot with 35 appended duplicates (Project 5). Project 2 requests seven days of hourly Kampala forecasts from the free Open-Meteo API; its row count and forecast dates update on each refresh.
 
-I've completed high-impact simulations with **BCG** (85% accuracy churn prediction model), **Tata Consultancy Services** (executive sales dashboards), **Deloitte** (forensic technology analysis), and **Quantium** (customer analytics). Currently, I'm working remotely as a Data Analyst at **Premier Jet Pro** while pursuing an **MSc in Financial Engineering** at WorldQuant University to deepen my quantitative modeling expertise.
+## 5. Documented Cleaning Decisions
 
-I'm certified in Data Analytics, AI Engineering, and Python Programming, with a strong foundation in cybersecurity fundamentals.
+The cleaning case study normalizes mixed date and category formats, removes repeated transaction IDs, imputes missing quantities and prices with medians, and labels missing categories as Unclassified. The churn case study removes repeated customer IDs, maps contract labels to standard categories, and median-imputes numeric gaps. Other projects retain reproducibly generated records, document derived fields, and do not claim synthetic data as observed business performance.
 
----
+## 6. Methodology in Plain Language
 
-## 🎓 Education
+Project 1 quantifies data quality before and after a SQL-backed cleanup. Project 2 converts a public forecast into hourly rain-risk guidance for delivery scheduling. Project 3 defines executive KPIs and lets viewers move from region to store to product. Project 4 compares randomized conversion outcomes and tracks signup cohorts over time. Project 5 explores customer patterns, tests a held-out logistic churn model, and weighs intervention costs against retained margin.
 
-- **MSc in Financial Engineering** — WorldQuant University *(2025 – Present)*
-- **BSc in Computer Science** — Makerere University, Kampala, Uganda *(2018 – 2022)*
-- **Certificate in Climate Action Technology** — Anant National University, Ahmedabad, India *(2023 – 2024)*
+## 7. Standalone Visuals
 
----
+**Order data quality**
 
-## 💼 Experience
+![Before-and-after order data quality](01-messy-data-cleaning-case-study/outputs/data_quality_before_after.png)
 
-- **Data Analyst**, Premier Jet Pro (Remote) — *Oct 2024 – Present*
-- **Junior Data Science Intern**, BCG (Remote) — *Feb 2025 – Apr 2025*
-- **Data Science Intern**, Quantium (Remote) — *Jan 2025 – Apr 2025*
-- **Junior Data Analyst**, Tata Consultancy Services (Remote) — *Mar 2025 – Apr 2025*
-- **Junior Data Analyst**, Deloitte Australia Data Analytics (Remote)
-- **Data Visualization Intern**, Excelerate — *May 2025 – Present*
-- **Founder**, TUSH Technologies — *Jan 2023 – Mar 2025*
-- **Manager, Machine Operations and IT**, Rwenzori Bottling Company Ltd — *Jul 2010 – Aug 2018*
-- **IT Intern**, Computing Palace — *Jun 2020 – Aug 2021*
+**Retail performance**
 
----
+![Monthly retail sales](03-executive-kpi-bi-dashboard/outputs/monthly_sales.png)
 
-## 🚀 Featured Projects
+**Retention and experiment outcomes**
 
-**Clima.ai Chatbot Development**
-Pioneered a multilingual climate change chatbot (Luganda, Swahili), increasing community engagement by 25%.
+![Retention curve and conversion by experiment variant](04-cohort-retention-ab-test/outputs/retention_and_experiment.png)
 
-**Recipe Site Traffic Prediction**
-Achieved 78.2% precision predicting high-traffic recipes using Python (Pandas, Scikit-learn) on a cleaned 947-row dataset.
+**Churn segments**
 
-**Benefit Package Benchmarking Dashboard**
-Built a Power BI dashboard for Challenges Uganda, increasing decision-making efficiency by 20%.
+![Historical churn rate by contract type](05-end-to-end-business-case-study/outputs/churn_by_contract.png)
 
-**Customer Sales Analysis**
-Extracted insights from 8 SQL tables using JOINs/VIEWs, enhancing sales strategies by 15%.
+## 8. Actionable Recommendation
 
----
+Use the case studies as decision templates, not as evidence about a real company. Start by validating local data definitions and costs, then pilot the relevant intervention with a comparison group and scale only when incremental margin or operating benefit is demonstrated.
 
-## 🛠️ Skills
+## 9. Last Updated Date
 
-**Data & ML:** SQL · Python (Pandas, NumPy, Scikit-learn, Statsmodels) · Power BI · Tableau · Excel · PySpark
-**Visualization:** Matplotlib · Seaborn · DAX
-**Cloud:** Microsoft Azure (Databricks, Data Lake, Data Warehouse)
-**AI & Evaluation:** Model Evaluation · Prompt Engineering · AI QA
-**Security:** CISSP · CCNA · (ISC)² Security Principles
-**Soft Skills:** Problem Solving · Collaboration · Communication · Commercial Thinking
-
----
-
-## 🏆 Awards
-
-- Innovation in Climate Technology — Anant National University (2024)
-- Top Performer, BCG Churn Prediction Simulation (2025)
-
----
-
-## 📫 Get In Touch
-
-Email me at [tonitushabenyaru09@gmail.com](mailto:tonitushabenyaru09@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/tushabetonny-7b8a961bb).
+Last updated: 19 December 2026.
