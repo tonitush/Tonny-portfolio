@@ -8,7 +8,7 @@ Six thousand generated retail order lines cover four regions, eight stores, and 
 
 - [Open the interactive KPI dashboard](outputs/dashboard.html)
 - [View the KPI definitions and values](outputs/kpi_summary.csv)
-- [Hosted dashboard (GitHub Pages)](LINK_HERE)
+- [Hosted interactive KPI dashboard](https://tonitush.github.io/Tonny-portfolio/03-executive-kpi-bi-dashboard/outputs/dashboard.html)
 
 ## 4. Data Source Context
 

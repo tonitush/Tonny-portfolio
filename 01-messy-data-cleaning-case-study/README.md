@@ -8,7 +8,7 @@ The sample contains mixed date formats, inconsistent category labels, missing va
 
 - [View the before-and-after quality report](outputs/data_quality_before_after.csv)
 - [View the quality chart](outputs/data_quality_before_after.png)
-- [Hosted dashboard (GitHub Pages)](LINK_HERE)
+- [Published portfolio landing page](https://tonitush.github.io/Tonny-portfolio/#projects)
 
 ## 4. Data Source Context
 

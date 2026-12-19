@@ -8,7 +8,7 @@ The script pulls hourly precipitation probability, rainfall, temperature, and wi
 
 - [View the latest rain-risk chart](outputs/delivery_rain_risk_by_hour.png)
 - [See the scheduled refresh workflow](https://github.com/tonitush/Tonny-portfolio/actions/workflows/update_data.yml)
-- [Hosted dashboard (GitHub Pages)](LINK_HERE)
+- [Live forecast chart on GitHub Pages](https://tonitush.github.io/Tonny-portfolio/02-live-data-dashboard/outputs/delivery_rain_risk_by_hour.png)
 
 ## 4. Data Source Context
 

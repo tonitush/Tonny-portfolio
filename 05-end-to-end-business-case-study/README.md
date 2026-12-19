@@ -8,7 +8,7 @@ The reproducible sample contains 2,500 synthetic customer records, missing value
 
 - [Read the stakeholder recommendation](outputs/stakeholder_recommendation.md)
 - [View churn by contract](outputs/churn_by_contract.png)
-- [Hosted dashboard (GitHub Pages)](LINK_HERE)
+- [Published portfolio landing page](https://tonitush.github.io/Tonny-portfolio/#projects)
 
 ## 4. Data Source Context
 

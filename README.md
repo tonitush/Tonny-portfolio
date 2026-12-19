@@ -13,7 +13,7 @@ This portfolio presents five end-to-end analytics projects, from messy operation
 - [Project 5 — End-to-End Churn Case Study](05-end-to-end-business-case-study/README.md)
 - [Interactive retail KPI dashboard](03-executive-kpi-bi-dashboard/outputs/dashboard.html)
 - [Scheduled weather-data refresh workflow](https://github.com/tonitush/Tonny-portfolio/actions/workflows/update_data.yml)
-- [GitHub Pages portfolio site](LINK_HERE) — replace this placeholder after publishing a hosted dashboard.
+- [GitHub Pages portfolio site](https://tonitush.github.io/Tonny-portfolio/)
 
 ## 4. Data Source Context
 

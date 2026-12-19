@@ -8,7 +8,7 @@ Four thousand synthetic users are randomly assigned to control or treatment, and
 
 - [View experiment and retention results](outputs/ab_test_results.csv)
 - [View the retention and conversion chart](outputs/retention_and_experiment.png)
-- [Hosted dashboard (GitHub Pages)](LINK_HERE)
+- [Published experiment chart on GitHub Pages](https://tonitush.github.io/Tonny-portfolio/04-cohort-retention-ab-test/outputs/retention_and_experiment.png)
 
 ## 4. Data Source Context
 
