@@ -2,3 +2,8 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.ipynb_checkpoints/
+
+# Ignore optional large source/model exports; app-required small artifacts stay tracked.
+**/data/raw_large_*
+**/outputs/large_model_*

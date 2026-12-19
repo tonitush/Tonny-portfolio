@@ -1,0 +1,7 @@
+metric,value
+control_model_holdout_auc,0.7737000219405581
+treatment_model_holdout_auc,0.8179147214441332
+persuadable_uplift_threshold,0.12
+margin_per_incremental_conversion,100.0
+discount_cost_per_targeted_customer,12.0
+roi_improvement_percentage_points,233.57166101059977

@@ -1,10 +1,18 @@
-# 1. Business Question First: How can an analyst turn unreliable business data into decisions that improve business performance?
+# Which customers should get retention support, how much should each store reorder, and who should receive a discount?
+
+This repository contains five Data Analyst case studies and four synthetic Data Science projects, from data cleaning through interactive dashboards and decision models. In the four new simulations, the churn model captures 43.2% of churners in the highest-risk 20%, inventory optimization reduces modeled one-cycle cost by 73.7%, document retrieval finds the expected passage in 8 of 8 benchmark questions, and targeted discounts improve modeled ROI by 233.6 percentage points versus discounting everyone.
+
+## 1. Business Question First
+
+How can teams use reliable analysis to focus customer retention, product availability, and marketing spend without mistaking a model score for proof of business impact?
 
 ## 2. Short Summary
 
-This portfolio presents five end-to-end analytics projects, from messy operational data to executive dashboards and a tested retention recommendation. The examples use reproducible synthetic business data, with one live Kampala weather feed to show an automated refresh in practice.
+The Data Analyst portfolio demonstrates cleaning, KPI reporting, cohort analysis, live weather context, and an end-to-end business case. The Data Science portfolio adds churn scoring, inventory forecasting, local document retrieval, and causal uplift modeling; all new numerical outcomes are from clearly labeled synthetic data.
 
 ## 3. Live Links
+
+### Data Analyst Projects
 
 - [Project 1 — Messy Data Cleaning](01-messy-data-cleaning-case-study/README.md)
 - [Project 2 — Live Data Dashboard](02-live-data-dashboard/README.md)
@@ -13,41 +21,52 @@ This portfolio presents five end-to-end analytics projects, from messy operation
 - [Project 5 — End-to-End Churn Case Study](05-end-to-end-business-case-study/README.md)
 - [Interactive retail KPI dashboard](03-executive-kpi-bi-dashboard/outputs/dashboard.html)
 - [Scheduled weather-data refresh workflow](https://github.com/tonitush/Tonny-portfolio/actions/workflows/update_data.yml)
-- [GitHub Pages portfolio site](https://tonitush.github.io/Tonny-portfolio/)
+- [Published GitHub Pages portfolio site](https://tonitush.github.io/Tonny-portfolio/)
+
+### Data Science Projects
+
+- [Project 1 — Customer Churn Prediction App](01-customer-churn-prediction-app/README.md) · [Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
+- [Project 2 — Demand Forecasting & Inventory](02-demand-forecasting-inventory/README.md) · [Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
+- [Project 3 — Document Q&A / RAG Pipeline](03-document-qa-rag-pipeline/README.md) · [Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
+- [Project 4 — Causal Inference / Uplift Marketing](04-causal-uplift-marketing/README.md) · [Launch Interactive App](YOUR_STREAMLIT_URL_HERE)
 
 ## 4. Data Source Context
 
-Projects 1, 3, 4, and 5 use generated, seeded sample data rather than real customer records. They cover a 500-row order export with 20 appended duplicate rows (Project 1), 6,000 retail order lines from January 2025 through June 2026 (Project 3), 4,000 experiment users signed up January–June 2025 (Project 4), and a 2,500-customer churn snapshot with 35 appended duplicates (Project 5). Project 2 requests seven days of hourly Kampala forecasts from the free Open-Meteo API; its row count and forecast dates update on each refresh.
+The five Data Analyst projects use seeded business examples, with one public Open-Meteo weather feed. The four Data Science datasets are generated and reproducible: a 6,040-row telecom snapshot; 8,802 daily store-product sales rows from 2024-2025 plus a 12-row inventory snapshot; one fictional handbook with eight benchmark questions; and 8,035 randomized discount-experiment rows. The reported Data Science impacts are model or simulator estimates, not observed company results.
 
 ## 5. Documented Cleaning Decisions
 
-The cleaning case study normalizes mixed date and category formats, removes repeated transaction IDs, imputes missing quantities and prices with medians, and labels missing categories as Unclassified. The churn case study removes repeated customer IDs, maps contract labels to standard categories, and median-imputes numeric gaps. Other projects retain reproducibly generated records, document derived fields, and do not claim synthetic data as observed business performance.
+The Data Analyst projects document transaction deduplication, category/date standardization, missing-value handling, and derived business metrics in their READMEs. The Data Science projects document their own duplicate handling, imputation, label normalization, holdout design, and synthetic assumptions in each project README. Simulator-only potential outcomes are excluded from uplift model features and used only to compute the synthetic policy comparison.
 
 ## 6. Methodology in Plain Language
 
-Project 1 quantifies data quality before and after a SQL-backed cleanup. Project 2 converts a public forecast into hourly rain-risk guidance for delivery scheduling. Project 3 defines executive KPIs and lets viewers move from region to store to product. Project 4 compares randomized conversion outcomes and tracks signup cohorts over time. Project 5 explores customer patterns, tests a held-out logistic churn model, and weighs intervention costs against retained margin.
+The Data Analyst projects cover SQL and pandas cleanup, weather-based delivery context, interactive retail drill-downs, retention cohorts and A/B testing, and churn analysis. The Data Science projects use a class-weighted XGBoost classifier with SHAP explanations; a time-based random-forest demand forecast with cost-sensitive reorder levels; local TF-IDF passage retrieval; and a two-model T-learner for discount uplift. Each project includes its own reproduction instructions and trade-offs.
 
 ## 7. Standalone Visuals
 
-**Order data quality**
+**Data Analyst portfolio**
 
 ![Before-and-after order data quality](01-messy-data-cleaning-case-study/outputs/data_quality_before_after.png)
 
-**Retail performance**
-
 ![Monthly retail sales](03-executive-kpi-bi-dashboard/outputs/monthly_sales.png)
-
-**Retention and experiment outcomes**
 
 ![Retention curve and conversion by experiment variant](04-cohort-retention-ab-test/outputs/retention_and_experiment.png)
 
-**Churn segments**
-
 ![Historical churn rate by contract type](05-end-to-end-business-case-study/outputs/churn_by_contract.png)
+
+**Data Science portfolio**
+
+![Churn model ROC and precision-recall curves](01-customer-churn-prediction-app/outputs/roc_pr_curves.png)
+
+![Demand forecast and observed daily sales](02-demand-forecasting-inventory/outputs/forecast_vs_actual.png)
+
+![Top-ranked evidence similarity on the handbook benchmark](03-document-qa-rag-pipeline/outputs/retrieval_quality.png)
+
+![Expected ROI by discount targeting policy](04-causal-uplift-marketing/outputs/roi_comparison.png)
 
 ## 8. Actionable Recommendation
 
-Use the case studies as decision templates, not as evidence about a real company. Start by validating local data definitions and costs, then pilot the relevant intervention with a comparison group and scale only when incremental margin or operating benefit is demonstrated.
+Treat these projects as decision templates. Validate definitions, data quality, model performance, and unit economics with real business data; run controlled pilots before acting on predictions; and scale only when incremental customer or operating outcomes are demonstrated.
 
 ## 9. Last Updated Date
 

@@ -1,0 +1,9 @@
+question,top1_similarity,top1_hit,source_passage
+How long does a customer have to request a refund?,0.12090806021035397,True,1
+How many days does standard delivery take in the Central region?,0.2939109859167901,True,1
+How long is the limited warranty for portable lights?,0.2712148115936688,True,2
+What is the first response target for support?,0.17584666705268454,True,3
+How long are support tickets retained?,0.226717605854851,True,3
+What service level does inventory planning target?,0.1819622447826044,True,4
+Who approves discounts above ten percent?,0.24110154671529072,True,4
+When should a safety complaint be escalated?,0.14717381991916587,True,5

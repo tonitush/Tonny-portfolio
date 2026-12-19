@@ -1,0 +1,4 @@
+policy,expected_total_cost_per_lead_cycle
+No reorder,2206.8300000000004
+Reorder to mean demand,830.9499999999999
+Cost-optimal order-up-to level,581.48

@@ -1,0 +1,9 @@
+metric,value
+test_customers,1500.0
+churn_prevalence,0.29333333333333333
+roc_auc,0.7756968267581474
+average_precision,0.5964479592033145
+precision_at_0_5,0.5008264462809917
+recall_at_0_5,0.6886363636363636
+top_20pct_churn_capture,0.4318181818181818
+top_20pct_capture_lift_vs_random,2.159090909090909

@@ -1,0 +1,337 @@
+store,sku,date,is_holiday,promotion,predicted_units
+Kampala Central,Coffee,2026-01-01,1,0,25.73
+Kampala Central,Coffee,2026-01-02,0,0,18.56
+Kampala Central,Coffee,2026-01-03,0,0,20.18
+Kampala Central,Coffee,2026-01-04,0,0,21.48
+Kampala Central,Coffee,2026-01-05,0,0,18.36
+Kampala Central,Coffee,2026-01-06,0,0,18.66
+Kampala Central,Coffee,2026-01-07,0,0,19.87
+Kampala Central,Coffee,2026-01-08,0,0,18.72
+Kampala Central,Coffee,2026-01-09,0,0,22.34
+Kampala Central,Coffee,2026-01-10,0,0,23.45
+Kampala Central,Coffee,2026-01-11,0,0,24.28
+Kampala Central,Coffee,2026-01-12,0,0,19.01
+Kampala Central,Coffee,2026-01-13,0,0,18.48
+Kampala Central,Coffee,2026-01-14,0,0,19.34
+Kampala Central,Coffee,2026-01-15,0,0,18.73
+Kampala Central,Coffee,2026-01-16,0,0,21.2
+Kampala Central,Coffee,2026-01-17,0,0,20.95
+Kampala Central,Coffee,2026-01-18,0,0,21.35
+Kampala Central,Coffee,2026-01-19,0,0,20.1
+Kampala Central,Coffee,2026-01-20,0,0,19.76
+Kampala Central,Coffee,2026-01-21,0,0,19.91
+Kampala Central,Coffee,2026-01-22,0,0,18.37
+Kampala Central,Coffee,2026-01-23,0,0,19.36
+Kampala Central,Coffee,2026-01-24,0,0,19.24
+Kampala Central,Coffee,2026-01-25,0,0,21.08
+Kampala Central,Coffee,2026-01-26,1,0,26.18
+Kampala Central,Coffee,2026-01-27,0,0,16.22
+Kampala Central,Coffee,2026-01-28,0,0,17.99
+Kampala Central,Rice,2026-01-01,1,0,11.71
+Kampala Central,Rice,2026-01-02,0,0,12.21
+Kampala Central,Rice,2026-01-03,0,0,13.71
+Kampala Central,Rice,2026-01-04,0,0,13.85
+Kampala Central,Rice,2026-01-05,0,0,11.14
+Kampala Central,Rice,2026-01-06,0,0,11.43
+Kampala Central,Rice,2026-01-07,0,0,11.12
+Kampala Central,Rice,2026-01-08,0,0,10.52
+Kampala Central,Rice,2026-01-09,0,0,11.88
+Kampala Central,Rice,2026-01-10,0,0,13.82
+Kampala Central,Rice,2026-01-11,0,0,14.3
+Kampala Central,Rice,2026-01-12,0,0,11.16
+Kampala Central,Rice,2026-01-13,0,0,11.61
+Kampala Central,Rice,2026-01-14,0,0,11.92
+Kampala Central,Rice,2026-01-15,0,0,10.66
+Kampala Central,Rice,2026-01-16,0,0,12.19
+Kampala Central,Rice,2026-01-17,0,0,15.22
+Kampala Central,Rice,2026-01-18,0,0,15.6
+Kampala Central,Rice,2026-01-19,0,0,9.82
+Kampala Central,Rice,2026-01-20,0,0,9.99
+Kampala Central,Rice,2026-01-21,0,0,9.58
+Kampala Central,Rice,2026-01-22,0,0,9.98
+Kampala Central,Rice,2026-01-23,0,0,13.81
+Kampala Central,Rice,2026-01-24,0,0,16.36
+Kampala Central,Rice,2026-01-25,0,0,16.14
+Kampala Central,Rice,2026-01-26,1,0,13.93
+Kampala Central,Rice,2026-01-27,0,0,13.23
+Kampala Central,Rice,2026-01-28,0,0,12.11
+Kampala Central,Cooking oil,2026-01-01,1,0,11.42
+Kampala Central,Cooking oil,2026-01-02,0,0,11.35
+Kampala Central,Cooking oil,2026-01-03,0,0,11.59
+Kampala Central,Cooking oil,2026-01-04,0,0,11.05
+Kampala Central,Cooking oil,2026-01-05,0,0,7.53
+Kampala Central,Cooking oil,2026-01-06,0,0,7.05
+Kampala Central,Cooking oil,2026-01-07,0,0,7.87
+Kampala Central,Cooking oil,2026-01-08,0,0,8.98
+Kampala Central,Cooking oil,2026-01-09,0,0,10.58
+Kampala Central,Cooking oil,2026-01-10,0,0,8.88
+Kampala Central,Cooking oil,2026-01-11,0,0,7.7
+Kampala Central,Cooking oil,2026-01-12,0,0,7.78
+Kampala Central,Cooking oil,2026-01-13,0,0,7.14
+Kampala Central,Cooking oil,2026-01-14,0,0,7.98
+Kampala Central,Cooking oil,2026-01-15,0,0,9.04
+Kampala Central,Cooking oil,2026-01-16,0,0,10.88
+Kampala Central,Cooking oil,2026-01-17,0,0,10.56
+Kampala Central,Cooking oil,2026-01-18,0,0,10.94
+Kampala Central,Cooking oil,2026-01-19,0,0,10.29
+Kampala Central,Cooking oil,2026-01-20,0,0,10.24
+Kampala Central,Cooking oil,2026-01-21,0,0,9.36
+Kampala Central,Cooking oil,2026-01-22,0,0,9.25
+Kampala Central,Cooking oil,2026-01-23,0,0,11.59
+Kampala Central,Cooking oil,2026-01-24,0,0,11.46
+Kampala Central,Cooking oil,2026-01-25,0,0,12.45
+Kampala Central,Cooking oil,2026-01-26,1,0,12.08
+Kampala Central,Cooking oil,2026-01-27,0,0,10.1
+Kampala Central,Cooking oil,2026-01-28,0,0,10.0
+Entebbe,Coffee,2026-01-01,1,0,13.83
+Entebbe,Coffee,2026-01-02,0,0,10.9
+Entebbe,Coffee,2026-01-03,0,0,12.85
+Entebbe,Coffee,2026-01-04,0,0,12.91
+Entebbe,Coffee,2026-01-05,0,0,12.93
+Entebbe,Coffee,2026-01-06,0,0,12.84
+Entebbe,Coffee,2026-01-07,0,0,13.62
+Entebbe,Coffee,2026-01-08,0,0,13.42
+Entebbe,Coffee,2026-01-09,0,0,13.93
+Entebbe,Coffee,2026-01-10,0,0,16.2
+Entebbe,Coffee,2026-01-11,0,0,14.61
+Entebbe,Coffee,2026-01-12,0,0,12.06
+Entebbe,Coffee,2026-01-13,0,0,11.94
+Entebbe,Coffee,2026-01-14,0,0,10.97
+Entebbe,Coffee,2026-01-15,0,0,10.5
+Entebbe,Coffee,2026-01-16,0,0,13.17
+Entebbe,Coffee,2026-01-17,0,0,15.03
+Entebbe,Coffee,2026-01-18,0,0,13.19
+Entebbe,Coffee,2026-01-19,0,0,10.08
+Entebbe,Coffee,2026-01-20,0,0,10.1
+Entebbe,Coffee,2026-01-21,0,0,10.47
+Entebbe,Coffee,2026-01-22,0,0,10.57
+Entebbe,Coffee,2026-01-23,0,0,13.16
+Entebbe,Coffee,2026-01-24,0,0,17.19
+Entebbe,Coffee,2026-01-25,0,0,17.9
+Entebbe,Coffee,2026-01-26,1,0,10.92
+Entebbe,Coffee,2026-01-27,0,0,9.53
+Entebbe,Coffee,2026-01-28,0,0,12.61
+Entebbe,Rice,2026-01-01,1,0,10.83
+Entebbe,Rice,2026-01-02,0,0,8.64
+Entebbe,Rice,2026-01-03,0,0,9.5
+Entebbe,Rice,2026-01-04,0,0,10.77
+Entebbe,Rice,2026-01-05,0,0,6.94
+Entebbe,Rice,2026-01-06,0,0,7.08
+Entebbe,Rice,2026-01-07,0,0,8.31
+Entebbe,Rice,2026-01-08,0,0,8.91
+Entebbe,Rice,2026-01-09,0,0,8.22
+Entebbe,Rice,2026-01-10,0,0,9.87
+Entebbe,Rice,2026-01-11,0,0,11.34
+Entebbe,Rice,2026-01-12,0,0,8.34
+Entebbe,Rice,2026-01-13,0,0,9.0
+Entebbe,Rice,2026-01-14,0,0,8.96
+Entebbe,Rice,2026-01-15,0,0,9.04
+Entebbe,Rice,2026-01-16,0,0,9.22
+Entebbe,Rice,2026-01-17,0,0,9.82
+Entebbe,Rice,2026-01-18,0,0,11.37
+Entebbe,Rice,2026-01-19,0,0,8.11
+Entebbe,Rice,2026-01-20,0,0,7.35
+Entebbe,Rice,2026-01-21,0,0,8.04
+Entebbe,Rice,2026-01-22,0,0,8.6
+Entebbe,Rice,2026-01-23,0,0,9.04
+Entebbe,Rice,2026-01-24,0,0,9.05
+Entebbe,Rice,2026-01-25,0,0,10.73
+Entebbe,Rice,2026-01-26,1,0,9.58
+Entebbe,Rice,2026-01-27,0,0,6.73
+Entebbe,Rice,2026-01-28,0,0,8.64
+Entebbe,Cooking oil,2026-01-01,1,0,7.07
+Entebbe,Cooking oil,2026-01-02,0,0,6.16
+Entebbe,Cooking oil,2026-01-03,0,0,6.26
+Entebbe,Cooking oil,2026-01-04,0,0,6.24
+Entebbe,Cooking oil,2026-01-05,0,0,3.42
+Entebbe,Cooking oil,2026-01-06,0,0,4.2
+Entebbe,Cooking oil,2026-01-07,0,0,4.65
+Entebbe,Cooking oil,2026-01-08,0,0,6.08
+Entebbe,Cooking oil,2026-01-09,0,0,6.04
+Entebbe,Cooking oil,2026-01-10,0,0,7.01
+Entebbe,Cooking oil,2026-01-11,0,0,7.37
+Entebbe,Cooking oil,2026-01-12,0,0,3.67
+Entebbe,Cooking oil,2026-01-13,0,0,4.54
+Entebbe,Cooking oil,2026-01-14,0,0,5.03
+Entebbe,Cooking oil,2026-01-15,0,0,6.29
+Entebbe,Cooking oil,2026-01-16,0,0,6.44
+Entebbe,Cooking oil,2026-01-17,0,0,7.41
+Entebbe,Cooking oil,2026-01-18,0,0,7.82
+Entebbe,Cooking oil,2026-01-19,0,0,4.01
+Entebbe,Cooking oil,2026-01-20,0,0,5.49
+Entebbe,Cooking oil,2026-01-21,0,0,5.87
+Entebbe,Cooking oil,2026-01-22,0,0,5.32
+Entebbe,Cooking oil,2026-01-23,0,0,5.52
+Entebbe,Cooking oil,2026-01-24,0,0,5.92
+Entebbe,Cooking oil,2026-01-25,0,0,6.76
+Entebbe,Cooking oil,2026-01-26,1,0,6.43
+Entebbe,Cooking oil,2026-01-27,0,0,5.67
+Entebbe,Cooking oil,2026-01-28,0,0,5.56
+Jinja,Coffee,2026-01-01,1,0,11.49
+Jinja,Coffee,2026-01-02,0,0,8.71
+Jinja,Coffee,2026-01-03,0,0,9.82
+Jinja,Coffee,2026-01-04,0,0,10.26
+Jinja,Coffee,2026-01-05,0,0,8.4
+Jinja,Coffee,2026-01-06,0,0,8.49
+Jinja,Coffee,2026-01-07,0,0,9.98
+Jinja,Coffee,2026-01-08,0,0,9.85
+Jinja,Coffee,2026-01-09,0,0,9.84
+Jinja,Coffee,2026-01-10,0,0,11.57
+Jinja,Coffee,2026-01-11,0,0,12.25
+Jinja,Coffee,2026-01-12,0,0,10.55
+Jinja,Coffee,2026-01-13,0,0,11.0
+Jinja,Coffee,2026-01-14,0,0,10.61
+Jinja,Coffee,2026-01-15,0,0,8.92
+Jinja,Coffee,2026-01-16,0,0,9.61
+Jinja,Coffee,2026-01-17,0,0,12.93
+Jinja,Coffee,2026-01-18,0,0,14.49
+Jinja,Coffee,2026-01-19,0,0,8.82
+Jinja,Coffee,2026-01-20,0,0,10.4
+Jinja,Coffee,2026-01-21,0,0,10.42
+Jinja,Coffee,2026-01-22,0,0,10.5
+Jinja,Coffee,2026-01-23,0,0,12.4
+Jinja,Coffee,2026-01-24,0,0,14.34
+Jinja,Coffee,2026-01-25,0,0,15.09
+Jinja,Coffee,2026-01-26,1,0,10.65
+Jinja,Coffee,2026-01-27,0,0,10.76
+Jinja,Coffee,2026-01-28,0,0,11.11
+Jinja,Rice,2026-01-01,1,0,9.93
+Jinja,Rice,2026-01-02,0,0,7.38
+Jinja,Rice,2026-01-03,0,0,6.76
+Jinja,Rice,2026-01-04,0,0,7.19
+Jinja,Rice,2026-01-05,0,0,6.89
+Jinja,Rice,2026-01-06,0,0,6.87
+Jinja,Rice,2026-01-07,0,0,8.32
+Jinja,Rice,2026-01-08,0,0,6.69
+Jinja,Rice,2026-01-09,0,0,6.06
+Jinja,Rice,2026-01-10,0,0,7.08
+Jinja,Rice,2026-01-11,0,0,7.72
+Jinja,Rice,2026-01-12,0,0,6.15
+Jinja,Rice,2026-01-13,0,0,6.07
+Jinja,Rice,2026-01-14,0,0,6.22
+Jinja,Rice,2026-01-15,0,0,4.66
+Jinja,Rice,2026-01-16,0,0,4.91
+Jinja,Rice,2026-01-17,0,0,8.58
+Jinja,Rice,2026-01-18,0,0,8.29
+Jinja,Rice,2026-01-19,0,0,6.39
+Jinja,Rice,2026-01-20,0,0,6.03
+Jinja,Rice,2026-01-21,0,0,6.48
+Jinja,Rice,2026-01-22,0,0,5.47
+Jinja,Rice,2026-01-23,0,0,6.61
+Jinja,Rice,2026-01-24,0,0,8.37
+Jinja,Rice,2026-01-25,0,0,8.37
+Jinja,Rice,2026-01-26,1,0,9.94
+Jinja,Rice,2026-01-27,0,0,7.34
+Jinja,Rice,2026-01-28,0,0,8.4
+Jinja,Cooking oil,2026-01-01,1,0,6.26
+Jinja,Cooking oil,2026-01-02,0,0,4.61
+Jinja,Cooking oil,2026-01-03,0,0,5.37
+Jinja,Cooking oil,2026-01-04,0,0,5.7
+Jinja,Cooking oil,2026-01-05,0,0,4.39
+Jinja,Cooking oil,2026-01-06,0,0,4.13
+Jinja,Cooking oil,2026-01-07,0,0,4.32
+Jinja,Cooking oil,2026-01-08,0,0,4.86
+Jinja,Cooking oil,2026-01-09,0,0,5.46
+Jinja,Cooking oil,2026-01-10,0,0,5.84
+Jinja,Cooking oil,2026-01-11,0,0,6.01
+Jinja,Cooking oil,2026-01-12,0,0,4.54
+Jinja,Cooking oil,2026-01-13,0,0,4.79
+Jinja,Cooking oil,2026-01-14,0,0,4.54
+Jinja,Cooking oil,2026-01-15,0,0,4.54
+Jinja,Cooking oil,2026-01-16,0,0,5.7
+Jinja,Cooking oil,2026-01-17,0,0,6.76
+Jinja,Cooking oil,2026-01-18,0,0,6.21
+Jinja,Cooking oil,2026-01-19,0,0,3.3
+Jinja,Cooking oil,2026-01-20,0,0,4.16
+Jinja,Cooking oil,2026-01-21,0,0,5.31
+Jinja,Cooking oil,2026-01-22,0,0,5.27
+Jinja,Cooking oil,2026-01-23,0,0,5.42
+Jinja,Cooking oil,2026-01-24,0,0,6.7
+Jinja,Cooking oil,2026-01-25,0,0,6.36
+Jinja,Cooking oil,2026-01-26,1,0,5.73
+Jinja,Cooking oil,2026-01-27,0,0,3.81
+Jinja,Cooking oil,2026-01-28,0,0,4.97
+Mbarara,Coffee,2026-01-01,1,0,10.94
+Mbarara,Coffee,2026-01-02,0,0,8.07
+Mbarara,Coffee,2026-01-03,0,0,8.85
+Mbarara,Coffee,2026-01-04,0,0,8.64
+Mbarara,Coffee,2026-01-05,0,0,8.59
+Mbarara,Coffee,2026-01-06,0,0,8.51
+Mbarara,Coffee,2026-01-07,0,0,8.77
+Mbarara,Coffee,2026-01-08,0,0,9.53
+Mbarara,Coffee,2026-01-09,0,0,9.98
+Mbarara,Coffee,2026-01-10,0,0,10.9
+Mbarara,Coffee,2026-01-11,0,0,11.01
+Mbarara,Coffee,2026-01-12,0,0,11.38
+Mbarara,Coffee,2026-01-13,0,0,11.19
+Mbarara,Coffee,2026-01-14,0,0,10.37
+Mbarara,Coffee,2026-01-15,0,0,9.04
+Mbarara,Coffee,2026-01-16,0,0,9.43
+Mbarara,Coffee,2026-01-17,0,0,11.31
+Mbarara,Coffee,2026-01-18,0,0,12.73
+Mbarara,Coffee,2026-01-19,0,0,9.11
+Mbarara,Coffee,2026-01-20,0,0,8.74
+Mbarara,Coffee,2026-01-21,0,0,8.41
+Mbarara,Coffee,2026-01-22,0,0,9.56
+Mbarara,Coffee,2026-01-23,0,0,11.65
+Mbarara,Coffee,2026-01-24,0,0,13.42
+Mbarara,Coffee,2026-01-25,0,0,14.31
+Mbarara,Coffee,2026-01-26,1,0,10.48
+Mbarara,Coffee,2026-01-27,0,0,8.2
+Mbarara,Coffee,2026-01-28,0,0,8.25
+Mbarara,Rice,2026-01-01,1,0,8.97
+Mbarara,Rice,2026-01-02,0,0,6.37
+Mbarara,Rice,2026-01-03,0,0,7.18
+Mbarara,Rice,2026-01-04,0,0,7.6
+Mbarara,Rice,2026-01-05,0,0,5.58
+Mbarara,Rice,2026-01-06,0,0,5.75
+Mbarara,Rice,2026-01-07,0,0,7.05
+Mbarara,Rice,2026-01-08,0,0,5.94
+Mbarara,Rice,2026-01-09,0,0,5.0
+Mbarara,Rice,2026-01-10,0,0,7.82
+Mbarara,Rice,2026-01-11,0,0,8.41
+Mbarara,Rice,2026-01-12,0,0,5.39
+Mbarara,Rice,2026-01-13,0,0,5.81
+Mbarara,Rice,2026-01-14,0,0,6.06
+Mbarara,Rice,2026-01-15,0,0,4.38
+Mbarara,Rice,2026-01-16,0,0,4.49
+Mbarara,Rice,2026-01-17,0,0,7.34
+Mbarara,Rice,2026-01-18,0,0,7.06
+Mbarara,Rice,2026-01-19,0,0,5.13
+Mbarara,Rice,2026-01-20,0,0,5.18
+Mbarara,Rice,2026-01-21,0,0,5.24
+Mbarara,Rice,2026-01-22,0,0,4.85
+Mbarara,Rice,2026-01-23,0,0,7.26
+Mbarara,Rice,2026-01-24,0,0,7.37
+Mbarara,Rice,2026-01-25,0,0,7.03
+Mbarara,Rice,2026-01-26,1,0,10.0
+Mbarara,Rice,2026-01-27,0,0,8.4
+Mbarara,Rice,2026-01-28,0,0,7.86
+Mbarara,Cooking oil,2026-01-01,1,0,6.78
+Mbarara,Cooking oil,2026-01-02,0,0,4.09
+Mbarara,Cooking oil,2026-01-03,0,0,4.98
+Mbarara,Cooking oil,2026-01-04,0,0,4.67
+Mbarara,Cooking oil,2026-01-05,0,0,3.72
+Mbarara,Cooking oil,2026-01-06,0,0,3.86
+Mbarara,Cooking oil,2026-01-07,0,0,3.97
+Mbarara,Cooking oil,2026-01-08,0,0,5.22
+Mbarara,Cooking oil,2026-01-09,0,0,5.64
+Mbarara,Cooking oil,2026-01-10,0,0,5.82
+Mbarara,Cooking oil,2026-01-11,0,0,4.44
+Mbarara,Cooking oil,2026-01-12,0,0,3.68
+Mbarara,Cooking oil,2026-01-13,0,0,3.83
+Mbarara,Cooking oil,2026-01-14,0,0,3.33
+Mbarara,Cooking oil,2026-01-15,0,0,4.69
+Mbarara,Cooking oil,2026-01-16,0,0,5.95
+Mbarara,Cooking oil,2026-01-17,0,0,6.37
+Mbarara,Cooking oil,2026-01-18,0,0,4.78
+Mbarara,Cooking oil,2026-01-19,0,0,3.24
+Mbarara,Cooking oil,2026-01-20,0,0,3.69
+Mbarara,Cooking oil,2026-01-21,0,0,3.62
+Mbarara,Cooking oil,2026-01-22,0,0,4.05
+Mbarara,Cooking oil,2026-01-23,0,0,4.78
+Mbarara,Cooking oil,2026-01-24,0,0,5.18
+Mbarara,Cooking oil,2026-01-25,0,0,4.93
+Mbarara,Cooking oil,2026-01-26,1,0,6.83
+Mbarara,Cooking oil,2026-01-27,0,0,4.7
+Mbarara,Cooking oil,2026-01-28,0,0,4.73

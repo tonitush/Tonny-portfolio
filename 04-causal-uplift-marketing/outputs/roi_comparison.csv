@@ -1,0 +1,3 @@
+policy,customers_targeted,share_of_population_pct,expected_incremental_conversions,expected_incremental_margin,discount_cost,net_incremental_profit,roi_pct,roi_improvement_vs_discount_everyone_pp
+Discount everyone,2000,100.0,71.36010954084085,7136.010954084085,24000.0,-16863.989045915914,-70.26662102464964,0.0
+Target predicted persuadables,600,30.0,189.5796287898841,18957.962878988412,7200.0,11757.962878988412,163.30503998595015,233.57166101059977
